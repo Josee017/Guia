@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guía de Pinto - Completa e Interactiva</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      // Configuración de Tailwind basada en el archivo 1.html (principal)
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              // Colores de fondo y texto del archivo 1.html
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              // Colores adicionales para superficie y borde, ajustados para ser consistentes
+              "text-light-primary": "#212529",
+              "text-dark-primary": "#e5e7eb",
+              "text-light-secondary": "#6c757d",
+              "text-dark-secondary": "#9ca3af",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1f2937",
+              "border-light": "#e5e7eb",
+              "border-dark": "#374151"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+            },
+            // Aumentando el redondeo para una estética más moderna
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        /* Estilos para ocultar/mostrar secciones, asegurando que la visible ocupe todo el espacio */
+        .page-section {
+            display: none;
+            min-height: calc(100vh - 56px - 84px); /* Altura total - Header - Footer */
+            padding-bottom: 2rem;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        .page-section.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200 scroll-smooth">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200/60 dark:border-gray-800/60 px-4 sm:px-10 py-3 sticky top-0 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm z-20 shadow-md dark:shadow-gray-900">
+<a class="flex items-center gap-4 text-gray-900 dark:text-white group" href="#" onclick="showSection('inicio'); return false;">
+<span class="material-symbols-outlined !text-3xl text-primary group-hover:text-primary/80 transition-colors">
+                                map
+                                </span>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Guía de Pinto</h2>
+</a>
+<div class="flex flex-1 justify-end gap-2 sm:gap-4">
+<button id="dark-mode-toggle" class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-200 dark:bg-gray-800 text-gray-900 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 shadow-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined light-icon">
+                                dark_mode
+                                </span>
+<span class="material-symbols-outlined dark-icon hidden">
+                                light_mode
+                                </span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1 mx-auto">
+<div class="@container px-4 py-8 sm:px-0 sm:py-5">
+
+
+<div id="inicio" class="page-section active">
+<div id="hero-container" class="p-0 sm:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-2xl items-center justify-center p-4 shadow-xl dark:shadow-2xl dark:shadow-gray-900" data-alt="Vista panorámica de la ciudad de Pinto al atardecer" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrSFreNQGtPdUUPHuiH-tisfjqz8dZLU9GHclrJPS8WWGbG0dLEtnkLn7T4IX_BvCvjGt0Jf8lBwolgJadVquh67nQwnkiDrsej9Af6kXMNA3s7BJlglgMPgHeu1ezM_Lfc3sYTt1hhf-kLmlYK6a7up5wV1kZiu68vxdww5mU8-n-bE46Mq0b53D_lxExjiZQkk0HE-6NHjQ0LHsdVypfR-EFIOKuqpPcIEgu0A6Z6_uTgrkp-s4vn7daqSl5pVQvHlO2LYhQMiQ");'>
+<div class="flex flex-col gap-2 text-center">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] drop-shadow-lg">
+                                            Descubre Pinto
+                                        </h1>
+<h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal max-w-md drop-shadow-md">
+                                            Explora la historia, la cultura, los servicios y los mejores rincones de nuestra ciudad.
+                                        </h2>
+</div>
+<a href="#" onclick="showSection('destacados'); return false;" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+<span class="truncate">Empezar a explorar</span>
+</a>
+</div>
+</div>
+
+<div id="categories-grid" class="p-4 sm:p-6">
+<h2 class="text-2xl font-black tracking-tighter text-gray-900 dark:text-white mb-6">Explora por Categoría</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-6">
+<a class="flex flex-col items-center justify-center gap-3 p-4 bg-surface-light dark:bg-surface-dark rounded-xl shadow-md border border-border-light dark:border-border-dark hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 group" href="#" onclick="openDetailModal('mi-pueblo'); return false;">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-primary/80 transition-colors">
+                                            gavel
+                                        </span>
+<span class="text-sm font-semibold text-center text-gray-900 dark:text-white">Historia Local</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-4 bg-surface-light dark:bg-surface-dark rounded-xl shadow-md border border-border-light dark:border-border-dark hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 group" href="#" onclick="openDetailModal('mi-barrio'); return false;">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-primary/80 transition-colors">
+                                            apartment
+                                        </span>
+<span class="text-sm font-semibold text-center text-gray-900 dark:text-white">Vida Residencial</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-4 bg-surface-light dark:bg-surface-dark rounded-xl shadow-md border border-border-light dark:border-border-dark hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 group" href="#" onclick="showSection('restaurantes'); return false;">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-primary/80 transition-colors">
+                                            restaurant
+                                        </span>
+<span class="text-sm font-semibold text-center text-gray-900 dark:text-white">Gastronomía</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-4 bg-surface-light dark:bg-surface-dark rounded-xl shadow-md border border-border-light dark:border-border-dark hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 group" href="#" onclick="openDetailModal('deportes'); return false;">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-primary/80 transition-colors">
+                                            sports_soccer
+                                        </span>
+<span class="text-sm font-semibold text-center text-gray-900 dark:text-white">Deportes</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-4 bg-surface-light dark:bg-surface-dark rounded-xl shadow-md border border-border-light dark:border-border-dark hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 group" href="#" onclick="openDetailModal('mi-instituto'); return false;">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-primary/80 transition-colors">
+                                            school
+                                        </span>
+<span class="text-sm font-semibold text-center text-gray-900 dark:text-white">Educación</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-4 bg-surface-light dark:bg-surface-dark rounded-xl shadow-md border border-border-light dark:border-border-dark hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 group" href="#" onclick="openDetailModal('guia-coches'); return false;">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-primary/80 transition-colors">
+                                            directions_car
+                                        </span>
+<span class="text-sm font-semibold text-center text-gray-900 dark:text-white">Movilidad</span>
+</a>
+</div>
+</div>
+</div>
+<div id="destacados" class="page-section">
+<div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 md:py-8">
+<h1 class="text-4xl font-black tracking-tighter text-gray-900 dark:text-white mb-8">Rincones Destacados de Pinto</h1>
+<div class="flex flex-col gap-10">
+
+<div class="flex flex-col md:flex-row bg-surface-light dark:bg-surface-dark rounded-2xl shadow-xl overflow-hidden group hover:shadow-2xl transition-shadow duration-300">
+<div class="w-full md:w-1/2 aspect-[16/10] md:aspect-auto bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvBtj9SCLd2HjDgW1xm1XiLeOALknUjOBli2nMLrP5z9hT636co8AF2mww16iBUylSkrkjPRYzyc_42ma6igmEAzyu5747JaxDQjS_aVdQPboQ14De9wCO7_GT2iSrx8uoeN5Ksu3KiOmadUCZxyH05cDn2k5ykK1vjwhGy7-xzaBCCsDqiCJCI-_XTh8GwYY36ghVj6qrhHPppxY4zPH2P2jgGplXl2Ip8xMoUueK2gq_bwo_EFjW2fH2KsRiwG8CAQdjzcf-AQ0');" data-alt="Vista panorámica del estanque y los árboles del Parque del Egido.">
+</div>
+<div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
+<p class="text-sm font-semibold text-primary mb-2">PULMÓN VERDE</p>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Parque del Egido</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-6">
+                                El parque más grande y emblemático de Pinto. Ideal para paseos, deportes y actividades en familia. Descubre su famoso estanque y sus extensas zonas arboladas.
+                            </p>
+<a href="#" onclick="showSection('parque-egido'); return false;" class="flex items-center justify-center md:justify-start gap-2 rounded-xl h-10 px-5 bg-primary text-white text-base font-bold hover:bg-primary/90 transition-colors self-start shadow-md">
+<span class="material-symbols-outlined !text-xl">explore</span>
+                                Explorar detalles
+                            </a>
+</div>
+</div>
+
+<div class="flex flex-col md:flex-row-reverse bg-surface-light dark:bg-surface-dark rounded-2xl shadow-xl overflow-hidden group hover:shadow-2xl transition-shadow duration-300">
+<div class="w-full md:w-1/2 aspect-[16/10] md:aspect-auto bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpdcZJIY-NcObDJjJwpFcfMePYMrriItAVvD_NUYVRk9_yHXKUesoANoydL0DyBpAH3_GVWN6GAy-nRHBFyw9MSByukE6czzccdVIM2TCgn6RMxF-Oef3SBoJqrExQ9jR1qwrwUXte7mq4Zk3K0iJPm87yEPtBdxUQzmWDrFRi9lKXJpwTYW38UuLrktHceU8ho530DkvgJ-0b9czEk0gPg7h6JkPim065pndF3bOMYSUM6N0Yk-zjya4gzEg02zE_64FNllD7HrE4');" data-alt="Zona de juegos infantiles en el Parque Juan Carlos I de Pinto." >
+</div>
+<div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
+<p class="text-sm font-semibold text-primary mb-2">OCIO Y FAMILIA</p>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Parque Juan Carlos I</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-6">
+                                Un espacio moderno con innovadoras zonas de juegos infantiles y pistas deportivas. El lugar favorito de los jóvenes y las familias para pasar las tardes.
+                            </p>
+<a href="#" onclick="openDetailModal('parque-juancarlos'); return false;" class="flex items-center justify-center md:justify-start gap-2 rounded-xl h-10 px-5 bg-gray-200 dark:bg-gray-800 text-gray-900 dark:text-white text-base font-bold hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors self-start shadow-md">
+<span class="material-symbols-outlined !text-xl">info</span>
+                                Ver ubicación
+                            </a>
+</div>
+</div>
+
+<div class="flex flex-col md:flex-row bg-surface-light dark:bg-surface-dark rounded-2xl shadow-xl overflow-hidden group hover:shadow-2xl transition-shadow duration-300">
+<div class="w-full md:w-1/2 aspect-[16/10] md:aspect-auto bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOsXqTJRw3zxDVFjXBpiJNF3fzh2Gjv2WKm6jPBucY4Q2qna9NbBWl3I3vW_HXL-KqqSkn_KPW4yfrgHA1APqOqSIcB7FtB75IaNLMrklmCAATWii8CkUS_GQcYWcMDRvB6RtgIEa2I5oKPYiGKMCi9zbF8Rr-t85IlOPLUI6x694eWtXkVdCOcyTlpV0BTvXSSaMrECgt8w_knKXafamJJYuHD0-vY1Mxy5XTvgp1sIFeIUVx59YbYiBjxxw7SqYZD9mSCG3dYnM');" data-alt="Plato de comida moderna en Éboli Gastro." >
+</div>
+<div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
+<p class="text-sm font-semibold text-primary mb-2">GASTRONOMÍA DE LUJO</p>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">ÉBOLI Gastro</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-6">
+                                Disfruta de la mejor alta cocina de autor en Pinto. Un restaurante elegante, perfecto para celebraciones o una experiencia culinaria inolvidable.
+                            </p>
+<a href="#" onclick="showSection('restaurantes'); return false;" class="flex items-center justify-center md:justify-start gap-2 rounded-xl h-10 px-5 bg-primary text-white text-base font-bold hover:bg-primary/90 transition-colors self-start shadow-md">
+<span class="material-symbols-outlined !text-xl">restaurant</span>
+                                Ver más restaurantes
+                            </a>
+</div>
+</div>
+
+
+</div>
+</div>
+</div>
+<div id="parque-egido" class="page-section">
+<div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+<div class="mb-8">
+<div class="flex flex-wrap gap-2 text-sm">
+<a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary dark:hover:text-primary" href="#" onclick="showSection('inicio'); return false;">Inicio</a>
+<span class="text-text-light-secondary dark:text-text-dark-secondary">/</span>
+<a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary dark:hover:text-primary" href="#" onclick="showSection('destacados'); return false;">Destacados</a>
+<span class="text-text-light-secondary dark:text-text-dark-secondary">/</span>
+<span class="text-gray-900 dark:text-white font-medium">Parque del Egido</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-12">
+<div class="lg:col-span-2">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden rounded-2xl min-h-[350px] md:min-h-[500px] shadow-xl" data-alt="Vista panorámica del estanque y los árboles del Parque del Egido en un día soleado." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvBtj9SCLd2HjDgW1xm1XiLeOALknUjOBli2nMLrP5z9hT636co8AF2mww16iBUylSkrkjPRYzyc_42ma6igmEAzyu5747JaxDQjS_aVdQPboQ14De9wCO7_GT2iSrx8uoeN5Ksu3KiOmadUCZxyH05cDn2k5ykK1vjwhGy7-xzaBCCsDqiCJCI-_XTh8GwYY36ghVj6qrhHPppxY4zPH2P2jgGplXl2Ip8xMoUueK2gq_bwo_EFjW2fH2KsRiwG8CAQdjzcf-AQ0');"></div>
+</div>
+<div class="flex flex-col gap-8">
+<div>
+<p class="text-sm font-semibold text-primary mb-2">PARQUE URBANO</p>
+<h1 class="text-4xl md:text-5xl font-black tracking-tighter text-gray-900 dark:text-white">Parque del Egido</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1 text-yellow-500">
+<span class="material-symbols-outlined" style="font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-size: 20px;">star_half</span>
+</div>
+<span class="text-sm text-gray-600 dark:text-gray-400">4.5 (120 reseñas)</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-base leading-relaxed">
+                                El **Parque del Egido** es el pulmón verde de Pinto y un lugar de encuentro para sus ciudadanos. Con una rica historia, ofrece amplias zonas verdes, áreas de juego y un estanque central. Es el lugar perfecto para un paseo relajante, hacer deporte o disfrutar de un día en familia.
+                            </p>
+</div>
+</div>
+<div class="mt-12 md:mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-12">
+<div class="lg:col-span-2">
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">Información Práctica</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex items-start gap-4 p-6 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl shadow-md transition-shadow duration-300 hover:shadow-lg">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Dirección</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm">C. de Pablo Picasso, s/n, 28320 Pinto, Madrid</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl shadow-md transition-shadow duration-300 hover:shadow-lg">
+<span class="material-symbols-outlined text-primary mt-1">schedule</span>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Horario</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Abierto 24 horas, todos los días</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl shadow-md transition-shadow duration-300 hover:shadow-lg">
+<span class="material-symbols-outlined text-primary mt-1">confirmation_number</span>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Entrada</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Acceso gratuito</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl shadow-md transition-shadow duration-300 hover:shadow-lg">
+<span class="material-symbols-outlined text-primary mt-1">info</span>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Más Info</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Ideal para niños y mascotas</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white">Ubicación</h3>
+<div class="w-full h-64 rounded-xl overflow-hidden shadow-lg border border-gray-200 dark:border-gray-800 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpdcZJIY-NcObDJjJwpFcfMePYMrriItAVvD_NUYVRk9_yHXKUesoANoydL0DyBpAH3_GVWN6GAy-nRHBFyw9MSByukE6czzccdVIM2TCgn6RMxF-Oef3SBoJqrExQ9jR1qwrwUXte7mq4Zk3K0iJPm87yEPtBdxUQzmWDrFRi9lKXJpwTYW38UuLrktHceU8ho530DkvgJ-0b9czEk0gPg7h6JkPim065pndF3bOMYSUM6N0Yk-zjya4gzEg02zE_64FNllD7HrE');" data-alt="Mapa mostrando la ubicación del Parque del Egido en Pinto, Madrid." data-location="Pinto, Madrid">
+<div class="flex items-center justify-center h-full w-full bg-black/10">
+<span class="material-symbols-outlined text-white text-5xl drop-shadow-lg">place</span>
+</div>
+</div>
+<a href="https://www.google.com/maps/dir/?api=1&destination=Parque+del+Egido,+Pinto,+Madrid" target="_blank" class="w-full flex items-center justify-center gap-2 rounded-xl h-12 bg-primary text-white text-base font-bold hover:bg-primary/90 transition-colors shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+<span class="material-symbols-outlined">directions</span>
+                                 Cómo llegar
+                             </a>
+<a href="https://www.google.com/maps/search/?api=1&query=Parque+del+Egido,+Pinto,+Madrid" target="_blank" class="w-full flex items-center justify-center gap-2 rounded-xl h-12 bg-gray-200 dark:bg-gray-800 text-gray-900 dark:text-white text-base font-bold hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+<span class="material-symbols-outlined">map</span>
+                                 Ver en mapa completo
+                             </a>
+</div>
+</div>
+</div>
+</div>
+<div id="restaurantes" class="page-section">
+<div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-1 justify-center py-8">
+<div class="layout-content-container flex flex-col w-full max-w-6xl flex-1">
+<div class="flex flex-wrap justify-between gap-4 p-4 pt-0 mb-4">
+<p class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Restaurantes y Comercios</p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-8 p-4 pt-0">
+<div class="flex flex-col group cursor-pointer bg-surface-light dark:bg-surface-dark rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-1" data-target-id="eboli-gastro" onclick="openDetailModal('eboli-gastro'); return false;">
+<div class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Plato de comida moderna en Éboli Gastro" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOsXqTJRw3zxDVFjXBpiJNF3fzh2Gjv2WKm6jPBucY4Q2qna9NbBWl3I3vW_HXL-KqqSkn_KPW4yfrgHA1APqOqSIcB7FtB75IaNLMrklmCAATWii8CkUS_GQcYWcMDRvB6RtgIEa2I5oKPYiGKMCi9zbF8Rr-t85IlOPLUI6x694eWtXkVdCOcyTlpV0BTvXSSaMrECgt8w_knKXafamJJYuHD0-vY1Mxy5XTvgp1sIFeIUVx59YbYiBjxxw7SqYZD9mSCG3dYnM");'></div>
+<div class="p-5 flex flex-col gap-3 flex-grow">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">ÉBOLI Gastro</h3>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Alta Cocina</span>
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Menú Degustación</span>
+</div>
+<div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<p class="text-sm">C/ Pablo Picasso, 10</p>
+</div>
+<div class="flex items-center gap-1 text-yellow-500 mt-auto pt-2">
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm ml-1 font-medium">(5.0)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col group cursor-pointer bg-surface-light dark:bg-surface-dark rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-1" data-target-id="panpintao" onclick="openDetailModal('panpintao'); return false;">
+<div class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Interior moderno de Panpintao con decoración de ladrillo visto" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtw1GVYNn0XR8i2DLHNqdKP4Sroi3QAxP4dVo28nrJpOtA62ItKOK3BMTELLFRcQaUyyfiP7Xg0RCoor78thQP4G4IK4W36KfUDxEgYysNmVKnZHlSTid_U6MzG4PdtpFgZKBEiMpxLJksfKh4_igApEjWfGSKcgQIf2_eLI3PRYYCYRIdmXK9tZrl6T5XUgpnHfi9xu04bkXwCq5U83UazIYG7SfL8RiEUrLyc6pQMJAYx9QLP9YccT3xX1W14VGS5A9C90Or04U");'></div>
+<div class="p-5 flex flex-col gap-3 flex-grow">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Restaurante Panpintao</h3>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Cocina de Autor</span>
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Terraza</span>
+</div>
+<div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<p class="text-sm">Av. Isabel La Católica, 1</p>
+</div>
+<div class="flex items-center gap-1 text-yellow-500 mt-auto pt-2">
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star_half</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm ml-1 font-medium">(4.6)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col group cursor-pointer bg-surface-light dark:bg-surface-dark rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-1" data-target-id="reverso-restaurante" onclick="openDetailModal('reverso-restaurante'); return false;">
+<div class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Plato gourmet en Reverso Restaurante" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQRvHIJ8pEXkPFSNZInO5FrGxffz_cmgBZ0lEsEVqORz1MVR1diRc-KQ2ZkZuxWJkwIrX1FHQSORTjD62zJVYmzmES9IpOT362CfQp8DVqC5kahzfLIAs8xdd5fO2VnnKV6tLBBFo608iVnTKzFtENjbjo1XVsdHmgv1GvWzq_Z7HWMV8qfoXWHK9dYO_k8JUJYqAK97lCm61OplJn0P7_Uv8Q1OckhcpaGJoVM9IISloJi1pIO6-U68fYoX-Y8jlCnBrH-YZt9c4");'></div>
+<div class="p-5 flex flex-col gap-3 flex-grow">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Reverso Restaurante</h3>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Cocina Creativa</span>
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Menú del Día</span>
+</div>
+<div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<p class="text-sm">C/ Ana de Austria, 1</p>
+</div>
+<div class="flex items-center gap-1 text-yellow-500 mt-auto pt-2">
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star_half</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm ml-1 font-medium">(4.7)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col group cursor-pointer bg-surface-light dark:bg-surface-dark rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-1" data-target-id="pizzeria-la-favorita" onclick="openDetailModal('pizzeria-la-favorita'); return false;">
+<div class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Pizza recién horneada sobre una mesa de madera" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4Jlfxk_lwRg2yEKjpQpa6qWXRPefRvm8JqbI5F7LmqovfVP-HCZMnih9NjOiEcPjlMh6cbginFGof8-8IlwEpuZv3FTfGp1wCz8gjINTzTN9_e9hIw3BtepmJEeemsRa2ASMXEQeoeU9_8yQWwrutwi_pe_lrGWLAecNzh1ybWaUzfbPIZqwXD9XYPmqEP3aP7gxgsPqyg79lvh9gvBqhpLUgaUcM35EDfijsaf1I_MW5gQY3-CBNfXU24dJNhpJsGcqIP90DLw8");'></div>
+<div class="p-5 flex flex-col gap-3 flex-grow">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Pizzería La Favorita</h3>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Italiana</span>
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">A Domicilio</span>
+</div>
+<div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<p class="text-sm">C/ Italia, 8</p>
+</div>
+<div class="flex items-center gap-1 text-yellow-500 mt-auto pt-2">
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star_half</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm ml-1 font-medium">(4.6)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col group cursor-pointer bg-surface-light dark:bg-surface-dark rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-1" data-target-id="cafeteria-el-centro" onclick="openDetailModal('cafeteria-el-centro'); return false;">
+<div class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Interior de una cafetería acogedora" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA772XibFuqRqWGlbI4n_F_0fS7MJQZCtdBLpX0RTzzFZASDvFC8y174-icW2pn07blWZSPTxJOdsFgGJKk1YdixQduyTogDrAnLPc_n458MZ4zTc86OGIx87b3gPRJLCJ6Y8XhlcdUbmUwMDO53rZ1mKm__qdRCeLAwWdLNj2TuuXEsCqiKp2JYOS3pVbQ9RnuOkjfVExEmRSxrxXcyXWhKmS_zSiPvi37_OSAVWpeYfBbmaS17aWHtJgrsbRBg8GeZRN88XeFqoc");'></div>
+<div class="p-5 flex flex-col gap-3 flex-grow">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Cafetería El Centro</h3>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Cafetería</span>
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Terraza</span>
+</div>
+<div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<p class="text-sm">Pza. de la Constitución, 5</p>
+</div>
+<div class="flex items-center gap-1 text-yellow-500 mt-auto pt-2">
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl text-gray-300 dark:text-gray-600">star</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm ml-1 font-medium">(4.3)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col group cursor-pointer bg-surface-light dark:bg-surface-dark rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-1" data-target-id="ferreteria-la-torre" onclick="openDetailModal('ferreteria-la-torre'); return false;">
+<div class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Variedad de herramientas colgadas en una pared" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxe2pcHdHdYOQoLUL3zItr5Ok4SC-XPt5CNMKQMusu66rcuGt3vYAO73XUdQIMPiKSFtvm0VjR4mRv_J2vDcc9Ui0QIHUObNkE98FcyYWwPCm1W357uqLmE-R_Uu0AqIuvK5OQuiTQBdsordzOgpPdEHiK65mXeHqg9vHaNGJSOIKn9mW8iHgcwhn08h2MQHQJsmxhjZZYkLGhClylANFGZnCX5y2TGafjwSZI52B_RDwCHDaqd8NowcPz3D2Q3iqzBv9rP0pljNA");'></div>
+<div class="p-5 flex flex-col gap-3 flex-grow">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Ferretería La Torre</h3>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Bricolaje</span>
+<span class="text-xs font-medium bg-primary/20 text-primary dark:text-primary rounded-full px-3 py-1">Suministros</span>
+</div>
+<div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<p class="text-sm">C/ Torrejón, 12</p>
+</div>
+<div class="flex items-center gap-1 text-yellow-500 mt-auto pt-2">
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+<span class="material-symbols-outlined !text-xl text-gray-300 dark:text-gray-600">star</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm ml-1 font-medium">(4.0)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="flex flex-col gap-6 px-5 py-10 text-center border-t border-gray-200 dark:border-gray-800 bg-surface-light dark:bg-surface-dark/50">
+<div class="flex flex-wrap items-center justify-center gap-6 sm:flex-row sm:justify-around">
+<a class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Sobre nosotros</a>
+<a class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Contacto</a>
+<a class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Política de Privacidad</a>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a href="#">
+<img class="w-6 h-6 dark:invert" data-alt="Facebook logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATNMLGs3tmzGy-S0nq-J_Y1p2QX2mNSIsyCTXoC7s_pY4czSVSDcvwrKnfX50D-oXjs38LobRL053a2M5W2bzpXc0VW2-Q4_ZKi2Zh9TWQOMX7uV_4ugumRRjpIzCQH_EE1Z3gM5BB8q2JvVchp4-8lQVC1WTCKwTP8XfNZNrKEhNqF_-zNP7BqYpV0aIhaggCN-wF-sWNkpNmrkGTgxorkUnTxqLJqrN6MbZFwIuCvx-az7ZdIf8CdXqdwarg2uN2r1wr-KFbHHM"/>
+</a>
+<a href="#">
+<img class="w-6 h-6 dark:invert" data-alt="X (formerly Twitter) logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuQNDog_zlK8CIRFvdZ3O9WH3R_Z9SJI3gUPi1l_5NbZPXs8pxI3EP7b43KJ9PeFMtYgnDYFLLC8c2t_xvAMOdN_UweOgm8d8OrXhXTvsyg1zMXMyyXRNSi8PFpKk-wGw0zK730WgtZLfpzroojIjTZy_qrHW6F1ORYzSIzOlZpMcImGLVEgfsWMMTyDMnjw5wZPFGh0gssWA64H3VXlp8A2V5ZEldHF0o8vWw6o1aotokqY5AfYoz9igwDo6G8fBpVbIQN3ktobc"/>
+</a>
+<a href="#">
+<img class="w-6 h-6 dark:invert" data-alt="Instagram logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfDJQQd3m5F471yJt6yQjZBPjY1q379z3wkgmCrfmru-Ij_rxF3NA2LvJTv8nXjmzFLpBcA-heDBHdk3Qvd9vy8UeNq0EM_zjIrNmaDKVPLjB9Z6GjNDtjdcbhZN0DOt1G5U9T8UqRBv9n-QKpK8jHxwarbzS-9oyxE3bGuSayva6TmeppgVCZG6uNFcBSBh_oEt997kMYtx0zOXGb8G7zQJTZHyiEkxO7MqsUq8knN7Fs1u6EvJ-YfI4DsEde98C94yFMVCJFpkc"/>
+</a>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal">© 2024 Guía de Pinto. Todos los derechos reservados.</p>
+</footer>
+<div id="detail-modal" class="fixed inset-0 z-50 bg-background-dark/80 backdrop-blur-sm hidden items-center justify-center p-4 transition-opacity duration-300 opacity-0" onclick="closeDetailModal(event)">
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
+<div class="p-6 sm:p-8 relative">
+<button class="absolute top-4 right-4 text-gray-500 hover:text-gray-900 dark:hover:text-white z-10 p-2 rounded-full bg-gray-100/50 dark:bg-gray-800/50 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors" onclick="closeDetailModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div id="modal-content" class="pt-2 sm:pt-4">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+    // --- LÓGICA DE NAVEGACIÓN ENTRE PANTALLAS ---
+    
+    /**
+     * Oculta todas las secciones principales y muestra solo la sección de destino.
+     * @param {string} sectionId - El ID de la sección a mostrar (ej: 'inicio', 'destacados').
+     */
+    function showSection(sectionId) {
+        // Ocultar todas las secciones
+        document.querySelectorAll('.page-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        
+        // Mostrar la sección de destino
+        const targetSection = document.getElementById(sectionId);
+        if (targetSection) {
+            targetSection.classList.add('active');
+            window.scrollTo(0, 0); // Asegurarse de que se vea desde el inicio
+        }
+    }
+
+    /**
+     * Función que ahora es un alias de showSection('destacados')
+     * Mantiene el nombre por si se usa en el HTML antiguo.
+     */
+    function startExploring() {
+        showSection('destacados');
+    }
+    
+    // --- LÓGICA DEL MODO OSCURO ---
+    document.addEventListener('DOMContentLoaded', () => {
+        const htmlElement = document.documentElement;
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        const lightIcon = darkModeToggle.querySelector('.light-icon');
+        const darkIcon = darkModeToggle.querySelector('.dark-icon');
+
+        // Función para aplicar o quitar la clase 'dark'
+        function toggleDarkMode() {
+            if (htmlElement.classList.contains('dark')) {
+                htmlElement.classList.remove('dark');
+                htmlElement.classList.add('light');
+                lightIcon.classList.remove('hidden');
+                darkIcon.classList.add('hidden');
+            } else {
+                htmlElement.classList.add('dark');
+                htmlElement.classList.remove('light');
+                lightIcon.classList.add('hidden');
+                darkIcon.classList.remove('hidden');
+            }
+        }
+        
+        // Comprobar el estado inicial (si se inicia con 'light' o 'dark' en el HTML)
+        if (htmlElement.classList.contains('dark')) {
+            lightIcon.classList.add('hidden');
+            darkIcon.classList.remove('hidden');
+        } else {
+            lightIcon.classList.remove('hidden');
+            darkIcon.classList.add('hidden');
+        }
+
+        // Asignar el listener al botón
+        darkModeToggle.addEventListener('click', toggleDarkMode);
+        
+    });
+    // --- FIN LÓGICA DEL MODO OSCURO ---
+
+
+    // Diccionario de contenido (placeholder) para las tarjetas y modales
+    const placeholderContent = {
+        // Contenido de la nueva tarjeta de Destacados
+        "parque-juancarlos": {
+            title: "Parque Juan Carlos I",
+            subtitle: "El Parque Familiar de Pinto",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDpdcZJIY-NcObDJjJwpFcfMePYMrriItAVvD_NUYVRk9_yHXKUesoANoydL0DyBpAH3_GVWN6GAy-nRHBFyw9MSByukE6czzccdVIM2TCgn6RMxF-Oef3SBoJqrExQ9jR1qwrwUXte7mq4Zk3K0iJPm87yEPtBdxUQzmWDrFRi9lKXJpwTYW38UuLrktHceU8ho530DkvgJ-0b9czEk0gPg7h6JkPim065pndF3bOMYSUM6N0Yk-zjya4gzEg02zE_64FNllD7HrE4",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Ubicado en la zona de expansión, el Parque Juan Carlos I es conocido por su diseño moderno y sus amplias zonas dedicadas al juego y al esparcimiento familiar. Es un lugar clave para la vida social de los vecinos.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Puntos de Interés</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li>Zona de <em>skate</em> y <em>parkour</em>.</li>
+                    <li>Áreas de césped para picnic y descanso.</li>
+                    <li>Máquinas biosaludables para el ejercicio de mayores.</li>
+                </ul>
+            `
+        },
+        // Contenidos de la parrilla de inicio
+        "mi-pueblo": {
+            title: "Mi Pueblo: Historia de Pinto",
+            subtitle: "Un viaje a través del tiempo",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuB_lUzSlCZVlzdHcTI4WuLB_NsualJ63lh__FbULHcJw7yxHdVOScURcDzZ5TK5m4yFtBd-1Vx16Q6-PJZwcCiwqN6I5vn5bqZCOuaVimxHwXPAbvLIYbxeTQyUm2S6gG3N0tlFG58G_XvsZmRJVg1hdu4SxXY1SEZ70TJo782euCbb9CK6uJVfdRKTV1dsOf3zNG-c-xwm7ssWavsJ5JWosQgpGGrUdyIcCSGvdiEUev797ryy7Mtt5ZRxA6GkzYb_NJVmi9VHGis",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Pinto, cuyo nombre se cree que deriva del latín "Pinctus" (pintado), tiene una rica historia que se remonta a la época romana. Sin embargo, su mayor esplendor histórico llegó durante la Edad Media y el Renacimiento. La ciudad se encuentra en el centro geográfico de la Península Ibérica, un punto de gran relevancia que antiguamente se señalaba como 'el centro de España'.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Monumentos Clave</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li>La <strong>Torre de Éboli</strong>, una fortaleza medieval que es el símbolo más reconocible de la ciudad.</li>
+                    <li>La <strong>Iglesia Parroquial de Santo Domingo de Silos</strong>, con elementos góticos y renacentistas.</li>
+                </ul>
+                <p class="text-gray-600 dark:text-gray-400">
+                    Hoy en día, Pinto es una ciudad moderna que ha sabido conservar su patrimonio, ofreciendo una alta calidad de vida y un fuerte sentido de comunidad.
+                </p>
+            `
+        },
+        "mi-barrio": {
+            title: "Mi Barrio: Vida Residencial",
+            subtitle: "Conoce las zonas de Pinto",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAQI_k9HwScoYuahw6xVRV-U9kkt1NBGfJ_VLtxgJPzDhbty1zu5xAJTnerRwetjJgnAlS23C3SnNFghiBzsMoRz5l1M1xZGavulpikAuXXMsm9fjKbkKL249YraqD5skAwcIofyArhXmTglaYC0Bo12buNPI1uiYAKfLik3-Ebz5JyMgv9iWzL5qJ2X3nTBOa55hXKqIPNE2jxLima1qOyszpdZukGq0UV-QWnFT3L123RHT4513OrcqV_yBnZS_kOBBLUZr-v0Rk",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Los barrios de Pinto ofrecen una mezcla de tranquilidad y servicios. Desde el centro histórico, con sus calles estrechas y tradicionales, hasta las zonas de expansión más modernas, cada área tiene su propia personalidad.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Servicios Clave</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li>Alta densidad de zonas verdes y parques.</li>
+                    <li>Centros de salud y hospitales de fácil acceso.</li>
+                    <li>Excelente conexión de transporte público (Cercanías Renfe y autobuses interurbanos).</li>
+                </ul>
+                <p class="text-gray-600 dark:text-gray-400">
+                    La planificación urbana se enfoca en la comodidad del peatón y la sostenibilidad, haciendo de Pinto un lugar ideal para vivir en familia.
+                </p>
+            `
+        },
+        "mi-instituto": {
+            title: "Mi Instituto: Centros Educativos",
+            subtitle: "Opciones de formación en Pinto",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCWxXEHEIO72lk9UxCif4Ig5VtWjxoigfF5wplQ7ReL5HeQKvBgWSId2XBlRZ-rhXCvFQm_xk7LPGhnJihRY9OXYoUywij0wqV7LC98ulor8rTrN1FDW6bQx5DamX_trlDulK6T2BlEyQbCYzkb69CJG1JoASTjRlTSxhOdvVPOq7wgU8YOn3v-FFXZun4K2JbSnVYAhpvdUgcwCv8CE_qflghEUrVrQzi8R9fK5Kusug2EBdxMLgUUwEOt9F0Ltw2sWo3vVaM1my4",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Pinto cuenta con una amplia oferta educativa, que abarca desde la educación infantil hasta la formación profesional y el bachillerato. Los institutos de la localidad destacan por su compromiso con la innovación pedagógica y la inclusión.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Destacados</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li>IES Pablo Picasso, reconocido por sus programas bilingües.</li>
+                    <li>IES Vicente Aleixandre, con una fuerte orientación tecnológica.</li>
+                </ul>
+                <p class="text-gray-600 dark:text-gray-400">
+                    La educación es un pilar fundamental en Pinto, con continuas inversiones en infraestructura y recursos.
+                </p>
+            `
+        },
+        "guia-coches": {
+            title: "Guía de Coches: Movilidad y Servicios",
+            subtitle: "Talleres y aparcamientos en la ciudad",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuD0RArnzNZyFRIud9eAc8qg9jEixWFg3kdnD2v8n0mmRUfK13MZWqK9ZwltZ6PanhZVA1sT6-J55ewW7mKplHkxImB_XZSjrKG3x-qqLrABBYR6hRj4gaV00q4AGCcP5FThMLKkT_tyvZgbx2O4ttBCDK93bmO6IJjMPTfLIe8am4H78m2S8__2ouPF41hTKpCj4A5rUlHTELzYnzKGVXEeJVknqO5JpJHPeDWseiroqLINM5iAN9EzPisLnd9Ce3OifpqsHrJp2bk",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Para los propietarios de vehículos, Pinto ofrece una variedad de servicios de alta calidad. Encontrarás desde talleres mecánicos especializados hasta concesionarios oficiales de las principales marcas.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Servicios Viales</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li>Zonas de aparcamiento regulado (ORA) y parkings públicos de fácil acceso.</li>
+                    <li>Numerosos talleres de chapa y pintura con buena reputación.</li>
+                </ul>
+                <p class="text-gray-600 dark:text-gray-400">
+                    La ciudad está bien comunicada por carretera (A-4, M-506), facilitando el desplazamiento tanto dentro como fuera de Pinto.
+                </p>
+            `
+        },
+        "deportes": {
+            title: "Deportes en Pinto: Actividad y Salud",
+            subtitle: "Clubes, polideportivos y rutas activas",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBaq1BFKudgsHvBmDcQnmvSWMOb-6OHSgu2fbIUJIe-h72O2_2B_VALKKgbDJNwPDvnolPwJyb48Hz5Jxb5P3pUC-O8ev7qA5SIkPOyj2h6ykSu584y0eh8o6-3DvJrqUskthuOMLc02Cy13JzkN6RkDgfVQswOrVo4udultTRvqpkWrjhEs69g4tfGt19bPS21WOtXFva30yTff7H0OyIRi0YtBXFIC2_-JU5B-OkNgMHsjr5JSbL-lUEEzHUS6E2uuw16ubLD-fQ",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Pinto es una ciudad vibrante con una gran afición al deporte. Cuenta con modernas instalaciones municipales y una amplia oferta de clubes deportivos que cubren desde el fútbol y el baloncesto hasta la natación y el atletismo.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Instalaciones Destacadas</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li>Polideportivo Municipal de Pinto, con piscina cubierta y pistas multiusos.</li>
+                    <li>Rutas ciclistas y de running que conectan con el entorno natural de la vega del Jarama.</li>
+                </ul>
+                <p class="text-gray-600 dark:text-gray-400">
+                    Únete a la comunidad deportiva de Pinto y aprovecha las numerosas oportunidades para mantenerte activo y saludable.
+                </p>
+            `
+        },
+        // Contenido de Restaurantes y Comercios (para el modal)
+        "eboli-gastro": {
+            title: "ÉBOLI Gastro",
+            subtitle: "Alta Cocina y Experiencias Gourmet",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBOsXqTJRw3zxDVFjXBpiJNF3fzh2Gjv2WKm6jPBucY4Q2qna9NbBWl3I3vW_HXL-KqqSkn_KPW4yfrgHA1APqOqSIcB7FtB75IaNLMrklmCAATWii8CkUS_GQcYWcMDRvB6RtgIEa2I5oKPYiGKMCi9zbF8Rr-t85IlOPLUI6x694eWtXkVdCOcyTlpV0BTvXSSaMrECgt8w_knKXafamJJYuHD0-vY1Mxy5XTvgp1sIFeIUVx59YbYiBjxxw7SqYZD9mSCG3dYnM",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Situado en el Hotel Sercotel Princesa de Éboli, ÉBOLI Gastro ofrece una cocina de autor con productos de primera calidad, enfocada en una experiencia gastronómica de alto nivel. Es conocido por sus menús de degustación y su elegante ambiente.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Detalles</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li><strong>Especialidad:</strong> Platos creativos de temporada.</li>
+                    <li><strong>Precio:</strong> €€€€ (Precio alto).</li>
+                    <li><strong>Dirección:</strong> Calle Pablo Picasso, 10.</li>
+                </ul>
+            `
+        },
+        "panpintao": {
+            title: "Restaurante Panpintao",
+            subtitle: "Fusión y Ambiente Moderno con Terraza",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCtw1GVYNn0XR8i2DLHNqdKP4Sroi3QAxP4dVo28nrJpOtA62ItKOK3BMTELLFRcQaUyyfiP7Xg0RCoor78thQP4G4IK4W36KfUDxEgYysNmVKnZHlSTid_U6MzG4PdtpFgZKBEiMpxLJksfKh4_igApEjWfGSKcgQIf2_eLI3PRYYCYRIdmXK9tZrl6T5XUgpnHfi9xu04bkXwCq5U83UazIYG7SfL8RiEUrLyc6pQMJAYx9QLP9YccT3xX1W14VGS5A9C90Or04U",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Panpintao destaca por su concepto de cocina de fusión y su gran terraza acristalada. Es el lugar perfecto para comidas de negocios o cenas relajadas, ofreciendo platos innovadores y un servicio atento.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Detalles</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li><strong>Especialidad:</strong> Cocina de autor, carnes y pescados.</li>
+                    <li><strong>Precio:</strong> €€€ (Precio medio-alto).</li>
+                    <li><strong>Dirección:</strong> Av. Isabel La Católica, 1.</li>
+                </ul>
+            `
+        },
+        "reverso-restaurante": {
+            title: "Reverso Restaurante",
+            subtitle: "Cocina Tradicional Renovada y Profesionalidad",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAQRvHIJ8pEXkPFSNZInO5FrGxffz_cmgBZ0lEsEVqORz1MVR1diRc-KQ2ZkZuxWJkwIrX1FHQSORTjD62zJVYmzmES9IpOT362CfQp8DVqC5kahzfLIAs8xdd5fO2VnnKV6tLBBFo608iVnTKzFtENjbjo1XVsdHmgv1GvWzq_Z7HWMV8qfoXWHK9dYO_k8JUJYqAK97lCm61OplJn0P7_Uv8Q1OckhcpaGJoVM9IISloJi1pIO6-U68fYoX-Y8jlCnBrH-YZt9c4",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Reverso es un referente de la buena mesa en Pinto. Combina la tradición con toques modernos en sus platos y ofrece una atención personalizada. Ideal para disfrutar de un menú del día de calidad o celebrar eventos especiales.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Detalles</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li><strong>Especialidad:</strong> Carrilleras, carnes a baja temperatura y postres caseros.</li>
+                    <li><strong>Precio:</strong> €€ (Precio medio).</li>
+                    <li><strong>Dirección:</strong> C/ Ana de Austria, 1, local 11.</li>
+                </ul>
+            `
+        },
+        "pizzeria-la-favorita": {
+            title: "Pizzería La Favorita",
+            subtitle: "Auténtico Sabor Italiano",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuB4Jlfxk_lwRg2yEKjpQpa6qWXRPefRvm8JqbI5F7LmqovfVP-HCZMnih9NjOiEcPjlMh6cbginFGof8-8IlwEpuZv3FTfGp1wCz8gjINTzTN9_e9hIw3BtepmJEeemsRa2ASMXEQeoeU9_8yQWwrutwi_pe_lrGWLAecNzh1ybWaUzfbPIZqwXD9XYPmqEP3aP7gxgsPqyg79lvh9gvBqhpLUgaUcM35EDfijsaf1I_MW5gQY3-CBNfXU24dJNhpJsGcqIP90DLw8",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Si buscas la mejor pizza en Pinto, La Favorita es un establecimiento popular con un sabor inigualable. Ingredientes frescos, masa fina y un horno tradicional. Perfecto para llevar, disfrutar a domicilio o cenar en su local.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Datos y Horarios</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li><strong>Especialidad:</strong> Pizza Diavola y opciones vegetarianas.</li>
+                    <li><strong>Precio:</strong> €€ (Precio medio).</li>
+                    <li><strong>Horario:</strong> 19:30–23:00.</li>
+                </ul>
+            `
+        },
+        "cafeteria-el-centro": {
+            title: "Cafetería El Centro",
+            subtitle: "El Clásico Punto de Encuentro",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA772XibFuqRqWGlbI4n_F_0fS7MJQZCtdBLpX0RTzzFZASDvFC8y174-icW2pn07blWZSPTxJOdsFgGJKk1YdixQduyTogDrAnLPc_n458MZ4zTc86OGIx87b3gPRJLCJ6Y8XhlcdUbmUwMDO53rZ1mKm__qdRCeLAwWdLNj2TuuXEsCqiKp2JYOS3pVbQ9RnuOkjfVExEmRSxrxXcyXWhKmS_zSiPvi37_OSAVWpeYfBbmaS17aWHtJgrsbRBg8GeZRN88XeFqoc",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    Cafetería tradicional en pleno corazón de Pinto. Ideal para desayunos, almuerzos rápidos y disfrutar de la cultura del café en un ambiente familiar. Dispone de una agradable terraza con vistas a la plaza.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Datos y Horarios</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li><strong>Especialidad:</strong> Churros con chocolate y variedad de bollería.</li>
+                    <li><strong>Precio:</strong> € (Económico).</li>
+                    <li><strong>Horario:</strong> 7:30–20:00.</li>
+                </ul>
+            `
+        },
+        "ferreteria-la-torre": {
+            title: "Ferretería La Torre",
+            subtitle: "Todo para tu Bricolaje y Hogar",
+            image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBxe2pcHdHdYOQoLUL3zItr5Ok4SC-XPt5CNMKQMusu66rcuGt3vYAO73XUdQIMPiKSFtvm0VjR4mRv_J2vDcc9Ui0QIHUObNkE98FcyYWwPCm1W357uqLmE-R_Uu0AqIuvK5OQuiTQBdsordzOgpPdEHiK65mXeHqg9vHaNGJSOIKn9mW8iHgcwhn08h2MQHQJsmxhjZZYkLGhClylANFGZnCX5y2TGafjwSZI52B_RDwCHDaqd8NowcPz3D2Q3iqzBv9rP0pljNA",
+            body: `
+                <p class="text-gray-600 dark:text-gray-400 mb-4">
+                    La Ferretería La Torre es el comercio local de confianza para cualquier necesidad de reparación o bricolaje. Cuentan con un amplio inventario y personal con conocimiento para asesorarte en tus proyectos.
+                </p>
+                <h4 class="font-bold text-gray-900 dark:text-white mb-2 mt-4">Servicios</h4>
+                <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 mb-4 ml-4">
+                    <li>Copias de llaves y mandos a distancia.</li>
+                    <li>Venta de herramientas, pintura y material eléctrico.</li>
+                    
+                </ul>
+                <p class="text-gray-600 dark:text-gray-400">
+                    ¡Soluciones rápidas y efectivas para tu hogar o jardín!
+                </p>
+            `
+        }
+    };
+
+    /**
+     * Abre la ventana modal con el contenido específico de la tarjeta.
+     * @param {string} targetId - El ID de la clave en placeholderContent.
+     */
+    function openDetailModal(targetId) {
+        const content = placeholderContent[targetId];
+        const modal = document.getElementById('detail-modal');
+        const modalContent = document.getElementById('modal-content');
+        
+        if (!content) {
+            console.error('Contenido no encontrado para el ID:', targetId);
+            return;
+        }
+
+        // 1. Generar HTML para el contenido
+        modalContent.innerHTML = `
+            <div class="mb-6">
+                <div class="w-full bg-center bg-no-repeat aspect-[16/9] bg-cover rounded-xl overflow-hidden mb-4 shadow-lg" style="background-image: url('${content.image}'); height: 250px;">
+                </div>
+                <p class="text-sm font-semibold text-primary mb-1">${content.subtitle}</p>
+                <h2 class="text-3xl font-black tracking-tighter text-gray-900 dark:text-white">${content.title}</h2>
+            </div>
+            <div class="content-body">${content.body}</div>
+        `;
+
+        // 2. Mostrar la modal con transiciones
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        // Forzar reflow para asegurar que las transiciones se ejecuten
+        void modal.offsetWidth;
+        modal.classList.remove('opacity-0');
+        document.querySelector('#detail-modal > div').classList.remove('scale-95');
+        document.body.classList.add('overflow-hidden'); // Desactivar scroll del fondo
+    }
+
+    /**
+     * Cierra la ventana modal.
+     * @param {Event} event - El evento de clic.
+     */
+    function closeDetailModal(event) {
+        const modal = document.getElementById('detail-modal');
+        const modalInner = document.querySelector('#detail-modal > div');
+        
+        // Determinar si el clic fue en el fondo o en el botón de cerrar
+        // Si no se proporciona evento o el evento no es el elemento modal, no hacemos nada (previene cierre accidental)
+        if (event && event.target !== modal && !event.target.closest('button.absolute')) {
+            return; 
+        }
+
+        // Aplicar transiciones para ocultar
+        modal.classList.add('opacity-0');
+        modalInner.classList.add('scale-95');
+        document.body.classList.remove('overflow-hidden'); 
+
+        // Ocultar después de la transición (300ms)
+        setTimeout(() => {
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }, 300);
+    }
+</script>
+</body></html>
